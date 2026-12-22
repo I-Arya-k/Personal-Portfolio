@@ -11,9 +11,9 @@ const RADIUS_CHOICES = [
 ];
 
 const ACCENT_HEX = {
-  champagne: { light: "#b38856", dark: "#cfa978" },
-  terracotta: { light: "#b85f45", dark: "#e0876b" },
-  sage: { light: "#5b7b65", dark: "#8ab096" }
+  champagne: { light: "#000000", dark: "#ecebe6" },
+  terracotta: { light: "#d9442f", dark: "#ff7a66" },
+  sage: { light: "#0b7a75", dark: "#3fd0c4" }
 } as const;
 
 export default function SkillsWorkbench() {
@@ -151,7 +151,7 @@ export default function SkillsWorkbench() {
                     onClick={() => setAccent(choice)}
                     className={`filter-btn ${accent === choice ? "active" : ""}`}
                   >
-                    {choice}
+                    {{ champagne: "mono", terracotta: "coral", sage: "teal" }[choice]}
                   </button>
                 ))}
               </div>

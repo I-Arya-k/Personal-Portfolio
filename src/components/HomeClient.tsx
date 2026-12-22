@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import AboutCraftStage from "@/components/AboutCraftStage";
 import BusinessCard3D from "@/components/BusinessCard3D";
 import ContactDesk from "@/components/ContactDesk";
@@ -24,16 +24,9 @@ const RIBBON_ITEMS = [
   "UI Engineering"
 ];
 
-const HERO_LENSES = [
-  { label: "UI Systems", note: "Clear typography, structured spacing & live design tokens." },
-  { label: "Responsive Grids", note: "Mobile-first layouts engineered across every viewport." },
-  { label: "Interactive Motion", note: "GPU-smooth 3D transforms, tilts & tactile micro-states." }
-];
+import Portrait from "@/components/Portrait";
 
 export default function HomeClient() {
-  const [heroPos, setHeroPos] = useState({ x: 32, y: 30 });
-  const [activeLens, setActiveLens] = useState(0);
-
   useEffect(() => {
     const elements = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]"));
     if (elements.length === 0) return;
@@ -66,87 +59,13 @@ export default function HomeClient() {
     <>
       <LoaderCurtain />
 
-      {/* 00 / Architectural Kinetic Hero */}
       <section id="home" aria-label="Introduction">
-        <div className="wrap">
-          <div className="hero-shell">
-            <div
-              className="hero-left hero-grid-bg"
-              style={
-                {
-                  "--hx": `${heroPos.x}%`,
-                  "--hy": `${heroPos.y}%`
-                } as React.CSSProperties
-              }
-              onMouseMove={(e) => {
-                const rect = e.currentTarget.getBoundingClientRect();
-                const x = Math.round(((e.clientX - rect.left) / rect.width) * 100);
-                const y = Math.round(((e.clientY - rect.top) / rect.height) * 100);
-                setHeroPos({ x, y });
-              }}
-            >
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="hero-eyebrow mono">
-                    <i aria-hidden="true" /> {PROFILE.location} · Open to Work
-                  </span>
-                  <span className="hero-coord mono" aria-hidden="true">
-                    XY {String(heroPos.x).padStart(2, "0")}·{String(heroPos.y).padStart(2, "0")}
-                  </span>
-                </div>
-
-                <h1 className="mt-6">
-                  <span className="l">Arya</span>
-                  <span className="l">Khanal</span>
-                </h1>
-
-                <p className="lead">{PROFILE.tagline}</p>
-
-                {/* Interactive Practice Lens Pills */}
-                <div className="hero-lens-box">
-                  <div className="flex flex-wrap gap-1.5" role="group" aria-label="Frontend focus">
-                    {HERO_LENSES.map((lens, idx) => (
-                      <button
-                        key={lens.label}
-                        type="button"
-                        onClick={() => setActiveLens(idx)}
-                        className={`filter-btn ${activeLens === idx ? "active" : ""}`}
-                      >
-                        {lens.label}
-                      </button>
-                    ))}
-                  </div>
-                  <p className="text-xs text-[var(--mute)] mt-2.5 m-0 leading-relaxed">
-                    {HERO_LENSES[activeLens].note}
-                  </p>
-                </div>
-
-                <div className="mt-6 flex flex-wrap items-center">
-                  <a href="#work" className="btn p">
-                    Explore Projects ↓
-                  </a>
-                  <a href="#contact" className="btn">
-                    Start a Conversation
-                  </a>
-                </div>
-              </div>
-
-              <div className="hero-meta-foot mono">
-                <span>{PROFILE.role}</span>
-                <span>{PROFILE.education}</span>
-                <span>{PROFILE.email}</span>
-              </div>
-            </div>
-
-            <div className="hero-right hero-studio-rings">
-              <span className="studio-orbit-ring studio-orbit-ring-1" aria-hidden="true" />
-              <span className="studio-orbit-ring studio-orbit-ring-2" aria-hidden="true" />
-              <div className="hero-right-head mono">
-                <span>00 / STUDIO CARD</span>
-                <span>3D INTERACTIVE SPECIMEN</span>
-              </div>
-              <BusinessCard3D />
-            </div>
+        <div className="wrap hero3">
+          <h1><span>Arya</span><span>Khanal</span></h1>
+          <Portrait />
+          <div className="hero3-foot">
+            <p>{PROFILE.role} in {PROFILE.location}. {PROFILE.tagline}</p>
+            <p><a href="#work">See my projects</a><a href="#contact">Contact me</a></p>
           </div>
         </div>
       </section>
@@ -226,6 +145,7 @@ export default function HomeClient() {
           </div>
 
           <ContactDesk />
+          <div className="contact-card"><BusinessCard3D /></div>
         </div>
       </section>
     </>

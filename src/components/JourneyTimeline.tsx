@@ -49,9 +49,9 @@ export default function JourneyTimeline() {
             >
               <span className={`journey-node ${step.highlight ? "is-current" : ""}`} aria-hidden="true" />
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="mono text-[11px] text-[#cfa978]">{step.aboutPeriod}</span>
+                <span className="mono text-[11px] text-[#ffb21e]">{step.aboutPeriod}</span>
                 {step.highlight && (
-                  <span className="mono text-[10px] px-2.5 py-0.5 rounded-full bg-[#cfa978]/15 text-[#cfa978] border border-[#cfa978]/30">
+                  <span className="mono text-[10px] px-2.5 py-0.5 rounded-full bg-[#ffb21e]/15 text-[#ffb21e] border border-[#ffb21e]/30">
                     Current Focus
                   </span>
                 )}

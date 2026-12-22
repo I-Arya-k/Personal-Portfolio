@@ -1,0 +1,16 @@
+:root{--bg:#ecebe6;--surface:#e2e1da;--surface-elev:#f5f4f0;--fg:#000;--mute:#55544f;--accent:#000;--accent-soft:rgba(0,0,0,.07);--accent-fg:#ecebe6;--inv-bg:#000;--inv-fg:#ecebe6;--inv-mute:#a3a29c;--nav-bg:rgba(236,235,230,.9);--line:rgba(0,0,0,.25);--radius-ui:0px;--shadow-soft:none}
+:root[data-theme="dark"]{--bg:#000;--surface:#0d0d0d;--surface-elev:#000;--fg:#ecebe6;--mute:#a3a29c;--accent:#ecebe6;--accent-soft:rgba(236,235,230,.1);--accent-fg:#000;--inv-bg:#ecebe6;--inv-fg:#000;--inv-mute:#55544f;--nav-bg:rgba(0,0,0,.9);--line:rgba(236,235,230,.25)}
+:root[data-accent="terracotta"]{--accent:#d9442f;--accent-soft:rgba(217,68,47,.12)}
+:root[data-theme="dark"][data-accent="terracotta"]{--accent:#ff7a66}
+:root[data-accent="sage"]{--accent:#0b7a75;--accent-soft:rgba(11,122,117,.12)}
+:root[data-theme="dark"][data-accent="sage"]{--accent:#3fd0c4}
+.inv{--line:color-mix(in srgb,var(--inv-fg) 25%,transparent)}
+.hero3{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:end;padding-block:48px}
+.hero3 h1{display:flex;flex-direction:column;margin:0;font:700 clamp(64px,11vw,156px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em}
+.slice{position:relative;margin:0;aspect-ratio:4/5;background:var(--surface)}
+.slice span{position:absolute;inset:0;display:grid;place-items:center;font:700 96px "Bricolage Grotesque",sans-serif;color:var(--mute)}
+.slice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero3-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;border-top:1px solid var(--fg)}
+.hero3-foot p{max-width:52ch}
+.hero3-foot a{color:var(--fg);font-weight:600;margin-right:24px}
+@media(max-width:760px){.hero3{grid-template-columns:1fr;gap:24px}.slice{width:min(300px,100%)}}

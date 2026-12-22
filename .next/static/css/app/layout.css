@@ -6,22 +6,22 @@
    ========================================================================== */
 
 :root {
-  --bg: #faf7f2;
-  --surface: #f2ece3;
+  --bg: #f4f6fc;
+  --surface: #e9edf9;
   --surface-elev: #ffffff;
   --fg: #262320;
   --mute: #756e66;
-  --accent: #b38856;
-  --accent-soft: rgba(179, 136, 86, 0.14);
-  --accent-fg: #faf7f2;
-  --inv-bg: #24211e;
+  --accent: #2f45d6;
+  --accent-soft: rgba(47, 69, 214, 0.14);
+  --accent-fg: #f4f6fc;
+  --inv-bg: #171b3d;
   --inv-fg: #f3ede4;
   --inv-mute: #a89f94;
   --nav-bg: rgba(250, 247, 242, 0.88);
   --line: rgba(38, 35, 32, 0.13);
   --radius-ui: 16px;
   --shadow-soft: 0 14px 36px rgba(38, 35, 32, 0.08);
-  --font-fraunces: "Fraunces";
+  --font-fraunces: "Bricolage Grotesque";
   --font-jakarta: "Plus Jakarta Sans";
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -31,16 +31,16 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1b1917;
-    --surface: #24211e;
+    --bg: #0c0f24;
+    --surface: #171b3d;
     --surface-elev: #2a2623;
     --fg: #efe9e0;
     --mute: #a39b90;
-    --accent: #cfa978;
-    --accent-soft: rgba(207, 169, 120, 0.15);
-    --accent-fg: #1b1917;
+    --accent: #ffb21e;
+    --accent-soft: rgba(255, 178, 30, 0.15);
+    --accent-fg: #0c0f24;
     --inv-bg: #23201d;
-    --inv-fg: #f2ece3;
+    --inv-fg: #e9edf9;
     --inv-mute: #a59d92;
     --nav-bg: rgba(27, 25, 23, 0.88);
     --line: rgba(239, 233, 224, 0.13);
@@ -50,16 +50,16 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #1b1917;
-  --surface: #24211e;
+  --bg: #0c0f24;
+  --surface: #171b3d;
   --surface-elev: #2a2623;
   --fg: #efe9e0;
   --mute: #a39b90;
-  --accent: #cfa978;
-  --accent-soft: rgba(207, 169, 120, 0.15);
-  --accent-fg: #1b1917;
+  --accent: #ffb21e;
+  --accent-soft: rgba(255, 178, 30, 0.15);
+  --accent-fg: #0c0f24;
   --inv-bg: #23201d;
-  --inv-fg: #f2ece3;
+  --inv-fg: #e9edf9;
   --inv-mute: #a59d92;
   --nav-bg: rgba(27, 25, 23, 0.88);
   --line: rgba(239, 233, 224, 0.13);
@@ -117,7 +117,7 @@ h3,
 h4,
 .big,
 .serif {
-  font-family: Fraunces, Georgia, serif;
+  font-family: Bricolage Grotesque, Georgia, serif;
   font-weight: 400;
   margin: 0;
   letter-spacing: -0.02em;
@@ -149,7 +149,7 @@ p {
 }
 
 .inv .big em {
-  color: #cfa978;
+  color: #ffb21e;
 }
 
 /* Silk Reading Progress Hairline */
@@ -211,9 +211,9 @@ p {
 }
 
 .inv .btn.p:hover {
-  background: #cfa978;
-  border-color: #cfa978;
-  color: #1b1917;
+  background: #ffb21e;
+  border-color: #ffb21e;
+  color: #0c0f24;
 }
 
 .btn.sm {
@@ -263,7 +263,7 @@ p {
 }
 
 .site-nav .lg {
-  font: 500 22px Fraunces, Georgia, serif;
+  font: 500 22px Bricolage Grotesque, Georgia, serif;
   white-space: nowrap;
 }
 
@@ -371,14 +371,14 @@ p {
 }
 
 .nav-drawer-links a {
-  font: 300 clamp(32px, 8vw, 50px) Fraunces, Georgia, serif;
+  font: 300 clamp(32px, 8vw, 50px) Bricolage Grotesque, Georgia, serif;
   text-decoration: none;
   line-height: 1.1;
 }
 
 .nav-drawer-links a.active {
   font-style: italic;
-  color: #cfa978;
+  color: #ffb21e;
 }
 
 /* Command Palette Modal (Ctrl+K / Jump) */
@@ -477,7 +477,7 @@ p {
   z-index: 260;
   background: var(--inv-bg);
   color: var(--inv-fg);
-  border: 1px solid rgba(207, 169, 120, 0.35);
+  border: 1px solid rgba(255, 178, 30, 0.35);
   padding: 10px 18px;
   border-radius: 999px;
   font-size: 13px;
@@ -528,7 +528,7 @@ section {
 
 .stats b {
   display: block;
-  font: 300 clamp(34px, 4.4vw, 52px) Fraunces, Georgia, serif;
+  font: 300 clamp(34px, 4.4vw, 52px) Bricolage Grotesque, Georgia, serif;
   letter-spacing: -0.03em;
   line-height: 1.05;
   margin-bottom: 4px;
@@ -761,7 +761,7 @@ section {
 
 .club-pill-card strong {
   display: block;
-  font: 500 15px Fraunces, Georgia, serif;
+  font: 500 15px Bricolage Grotesque, Georgia, serif;
   margin-bottom: 2px;
 }
 
@@ -781,7 +781,7 @@ section {
 /* Contact Row */
 .em {
   display: inline-block;
-  font: 300 clamp(24px, 3.8vw, 48px) Fraunces, Georgia, serif;
+  font: 300 clamp(24px, 3.8vw, 48px) Bricolage Grotesque, Georgia, serif;
   letter-spacing: -0.02em;
   text-decoration: none;
   line-height: 1.2;
@@ -796,7 +796,7 @@ section {
 }
 
 .inv .em:hover {
-  color: #cfa978;
+  color: #ffb21e;
 }
 
 .cl {
@@ -817,7 +817,7 @@ section {
 }
 
 .inv .cl a:hover {
-  color: #cfa978;
+  color: #ffb21e;
 }
 
 /* Footer */
@@ -925,7 +925,7 @@ footer .wrap {
   position: fixed;
   inset: 0;
   z-index: 250;
-  background: #24211e;
+  background: #171b3d;
   color: #f3ede4;
   display: flex;
   flex-direction: column;
@@ -944,7 +944,7 @@ footer .wrap {
 }
 
 #ld .n {
-  font: 300 clamp(76px, 16vw, 180px) Fraunces, Georgia, serif;
+  font: 300 clamp(76px, 16vw, 180px) Bricolage Grotesque, Georgia, serif;
   line-height: 0.85;
   letter-spacing: -0.04em;
   align-self: flex-end;
@@ -1032,8 +1032,8 @@ footer .wrap {
 /* Right Studio Panel (Warm Espresso Frame for Silver/Black 3D Card) */
 .hero-right {
   background:
-    radial-gradient(circle at 70% 25%, rgba(207, 169, 120, 0.16), transparent 60%),
-    #211e1b;
+    radial-gradient(circle at 70% 25%, rgba(255, 178, 30, 0.16), transparent 60%),
+    #171b3d;
   color: #f3ede4;
   padding: clamp(32px, 5vw, 48px);
   display: flex;
@@ -1102,7 +1102,7 @@ footer .wrap {
 /* Sleek Black Back */
 .fc.b {
   background:
-    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(207, 169, 120, 0.16), transparent 55%),
+    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(255, 178, 30, 0.16), transparent 55%),
     linear-gradient(145deg, #171615 0%, #090808 100%);
   color: #f3ede4;
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -1117,13 +1117,13 @@ footer .wrap {
 }
 
 .fc .ak {
-  font: italic 300 44px Fraunces, Georgia, serif;
+  font: italic 300 44px Bricolage Grotesque, Georgia, serif;
   line-height: 0.85;
   color: #262320;
 }
 
 .fc .nm {
-  font: 400 26px Fraunces, Georgia, serif;
+  font: 400 26px Bricolage Grotesque, Georgia, serif;
   line-height: 1.1;
 }
 
@@ -1138,7 +1138,7 @@ footer .wrap {
   background: none;
   border: none;
   padding: 0;
-  color: #cfa978;
+  color: #ffb21e;
   font: 500 14px "Plus Jakarta Sans", Inter, sans-serif;
   text-align: left;
   cursor: pointer;
@@ -1161,7 +1161,7 @@ footer .wrap {
   border-bottom: 1px solid var(--line);
   background: var(--surface);
   color: var(--mute);
-  font: italic 400 clamp(18px, 2.2vw, 24px) Fraunces, Georgia, serif;
+  font: italic 400 clamp(18px, 2.2vw, 24px) Bricolage Grotesque, Georgia, serif;
 }
 
 .ribbon-track {
@@ -1195,9 +1195,9 @@ footer .wrap {
   --line: rgba(243, 237, 228, 0.14);
   --fg: #f3ede4;
   --mute: #b5aca0;
-  --accent: #cfa978;
-  --accent-soft: rgba(207, 169, 120, 0.18);
-  --accent-fg: #1b1917;
+  --accent: #ffb21e;
+  --accent-soft: rgba(255, 178, 30, 0.18);
+  --accent-fg: #0c0f24;
 }
 
 /* Creative Asymmetric Bento Toolbox (With Live Accent + Radius Studio) */
@@ -1220,7 +1220,7 @@ footer .wrap {
 }
 
 .bento-card h3 {
-  font: italic 400 24px Fraunces, Georgia, serif;
+  font: italic 400 24px Bricolage Grotesque, Georgia, serif;
   margin-bottom: 10px;
 }
 
@@ -1294,7 +1294,7 @@ footer .wrap {
 .spine-fill {
   width: 100%;
   height: 100%;
-  background: #cfa978;
+  background: #ffb21e;
   transform-origin: top center;
   transform: scaleY(0.2);
   transition: transform 0.15s ease-out;
@@ -1322,7 +1322,7 @@ footer .wrap {
   height: 12px;
   border-radius: 50%;
   background: var(--inv-bg);
-  border: 2px solid #cfa978;
+  border: 2px solid #ffb21e;
 }
 
 .xp h3 {
@@ -1356,7 +1356,7 @@ article[id] {
 .hero-statement {
   max-width: 19ch;
   margin: 0 0 16px;
-  font: 400 clamp(24px, 3vw, 36px)/1.2 Fraunces, Georgia, serif;
+  font: 400 clamp(24px, 3vw, 36px)/1.2 Bricolage Grotesque, Georgia, serif;
   letter-spacing: -0.025em;
 }
 
@@ -1568,7 +1568,7 @@ article[id] {
   overflow: hidden;
   padding: 18px 0;
   background:
-    radial-gradient(ellipse at 50% 44%, rgba(207, 169, 120, 0.12), transparent 58%),
+    radial-gradient(ellipse at 50% 44%, rgba(255, 178, 30, 0.12), transparent 58%),
     radial-gradient(circle at 20% 80%, rgba(92, 130, 120, 0.08), transparent 46%),
     #121110;
   color: #f3ede4;
@@ -1625,7 +1625,7 @@ article[id] {
 }
 
 .ring-center-title span:last-child {
-  font-family: Fraunces, Georgia, serif;
+  font-family: Bricolage Grotesque, Georgia, serif;
   font-style: italic;
   font-weight: 300;
   color: #e6cbb0;
@@ -1680,7 +1680,7 @@ article[id] {
 .ring-card:hover,
 .ring-card:focus-visible {
   transform: translateY(-6px) scale(1.04);
-  border-color: #cfa978;
+  border-color: #ffb21e;
   box-shadow: 0 28px 56px rgba(0, 0, 0, 0.6);
   outline: none;
 }
@@ -1771,7 +1771,7 @@ article[id] {
 }
 
 .travel-title strong {
-  font: 400 23px/1.02 Fraunces, Georgia, serif;
+  font: 400 23px/1.02 Bricolage Grotesque, Georgia, serif;
 }
 
 .travel-title span {
@@ -1808,7 +1808,7 @@ article[id] {
   top: 32%;
   right: 14px;
   margin: 0;
-  font: 400 13px/1.25 Fraunces, Georgia, serif;
+  font: 400 13px/1.25 Bricolage Grotesque, Georgia, serif;
   text-align: right;
 }
 
@@ -1897,7 +1897,7 @@ article[id] {
 .edu-window > strong {
   display: block;
   margin: 4px 0;
-  font: 500 17px/1.1 Fraunces, Georgia, serif;
+  font: 500 17px/1.1 Bricolage Grotesque, Georgia, serif;
 }
 
 .edu-course {
@@ -1967,7 +1967,7 @@ article[id] {
 }
 
 .creative-title strong {
-  font: 500 22px/1.02 Fraunces, Georgia, serif;
+  font: 500 22px/1.02 Bricolage Grotesque, Georgia, serif;
 }
 
 .creative-cards {
@@ -2366,7 +2366,7 @@ article[id] {
 .studio-orbit-ring {
   position: absolute;
   border-radius: 50%;
-  border: 1px dashed rgba(207, 169, 120, 0.22);
+  border: 1px dashed rgba(255, 178, 30, 0.22);
   pointer-events: none;
   z-index: 0;
 }
@@ -2700,7 +2700,7 @@ article[id] {
 
 .journey-rail-fill {
   width: 100%;
-  background: #cfa978;
+  background: #ffb21e;
   border-radius: 999px;
   transition: height 0.2s ease-out;
 }
@@ -2724,7 +2724,7 @@ article[id] {
 .journey-card:hover,
 .journey-card.is-active {
   transform: translateX(4px);
-  border-color: rgba(207, 169, 120, 0.55);
+  border-color: rgba(255, 178, 30, 0.55);
   background: rgba(255, 255, 255, 0.06);
 }
 
@@ -2736,14 +2736,14 @@ article[id] {
   height: 10px;
   border-radius: 50%;
   background: var(--inv-bg);
-  border: 2px solid rgba(207, 169, 120, 0.5);
+  border: 2px solid rgba(255, 178, 30, 0.5);
   transition: transform 0.25s ease, background-color 0.25s ease;
 }
 
 .journey-card.is-active .journey-node,
 .journey-node.is-current {
-  background: #cfa978;
-  border-color: #cfa978;
+  background: #ffb21e;
+  border-color: #ffb21e;
   transform: scale(1.25);
 }
 
@@ -3094,7 +3094,7 @@ article[id] {
 }
 
 .inv .clean-list .num {
-  color: #cfa978;
+  color: #ffb21e;
 }
 
 /* Prev / Next Project Navigation */
@@ -3200,7 +3200,7 @@ article[id] {
 }
 
 .skill-panel-head h2 {
-  font: italic 400 26px Fraunces, Georgia, serif;
+  font: italic 400 26px Bricolage Grotesque, Georgia, serif;
 }
 
 .skill-item {
@@ -3379,6 +3379,26 @@ article[id] {
     padding: 20px;
   }
 }
+
+/*!******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/theme.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************/
+:root{--bg:#ecebe6;--surface:#e2e1da;--surface-elev:#f5f4f0;--fg:#000;--mute:#55544f;--accent:#000;--accent-soft:rgba(0,0,0,.07);--accent-fg:#ecebe6;--inv-bg:#000;--inv-fg:#ecebe6;--inv-mute:#a3a29c;--nav-bg:rgba(236,235,230,.9);--line:rgba(0,0,0,.25);--radius-ui:0px;--shadow-soft:none}
+:root[data-theme="dark"]{--bg:#000;--surface:#0d0d0d;--surface-elev:#000;--fg:#ecebe6;--mute:#a3a29c;--accent:#ecebe6;--accent-soft:rgba(236,235,230,.1);--accent-fg:#000;--inv-bg:#ecebe6;--inv-fg:#000;--inv-mute:#55544f;--nav-bg:rgba(0,0,0,.9);--line:rgba(236,235,230,.25)}
+:root[data-accent="terracotta"]{--accent:#d9442f;--accent-soft:rgba(217,68,47,.12)}
+:root[data-theme="dark"][data-accent="terracotta"]{--accent:#ff7a66}
+:root[data-accent="sage"]{--accent:#0b7a75;--accent-soft:rgba(11,122,117,.12)}
+:root[data-theme="dark"][data-accent="sage"]{--accent:#3fd0c4}
+.inv{--line:color-mix(in srgb,var(--inv-fg) 25%,transparent)}
+.hero3{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:end;padding-block:48px}
+.hero3 h1{display:flex;flex-direction:column;margin:0;font:700 clamp(64px,11vw,156px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em}
+.slice{position:relative;margin:0;aspect-ratio:4/5;background:var(--surface)}
+.slice span{position:absolute;inset:0;display:grid;place-items:center;font:700 96px "Bricolage Grotesque",sans-serif;color:var(--mute)}
+.slice img{position:absolute;inset:0;width:100%;height:100%;-o-object-fit:cover;object-fit:cover}
+.hero3-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;border-top:1px solid var(--fg)}
+.hero3-foot p{max-width:52ch}
+.hero3-foot a{color:var(--fg);font-weight:600;margin-right:24px}
+@media(max-width:760px){.hero3{grid-template-columns:1fr;gap:24px}.slice{width:min(300px,100%)}}
 
 /*!*****************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/app/globals.css ***!
@@ -4075,8 +4095,8 @@ video {
 .border-t {
   border-top-width: 1px;
 }
-.border-\[\#cfa978\]\/30 {
-  border-color: rgb(207 169 120 / 0.3);
+.border-\[\#ffb21e\]\/30 {
+  border-color: rgb(255 178 30 / 0.3);
 }
 .border-\[var\(--line\)\] {
   border-color: var(--line);
@@ -4111,9 +4131,6 @@ video {
   --tw-bg-opacity: 1;
   background-color: rgb(207 157 86 / var(--tw-bg-opacity, 1));
 }
-.bg-\[\#cfa978\]\/15 {
-  background-color: rgb(207 169 120 / 0.15);
-}
 .bg-\[\#d4a373\] {
   --tw-bg-opacity: 1;
   background-color: rgb(212 163 115 / var(--tw-bg-opacity, 1));
@@ -4129,6 +4146,9 @@ video {
 .bg-\[\#f5dfb0\] {
   --tw-bg-opacity: 1;
   background-color: rgb(245 223 176 / var(--tw-bg-opacity, 1));
+}
+.bg-\[\#ffb21e\]\/15 {
+  background-color: rgb(255 178 30 / 0.15);
 }
 .bg-\[var\(--accent-soft\)\] {
   background-color: var(--accent-soft);
@@ -4540,10 +4560,6 @@ video {
   --tw-text-opacity: 1;
   color: rgb(196 181 253 / var(--tw-text-opacity, 1));
 }
-.text-\[\#cfa978\] {
-  --tw-text-opacity: 1;
-  color: rgb(207 169 120 / var(--tw-text-opacity, 1));
-}
 .text-\[\#d1e5d8\] {
   --tw-text-opacity: 1;
   color: rgb(209 229 216 / var(--tw-text-opacity, 1));
@@ -4582,6 +4598,10 @@ video {
 .text-\[\#f7f3e9\] {
   --tw-text-opacity: 1;
   color: rgb(247 243 233 / var(--tw-text-opacity, 1));
+}
+.text-\[\#ffb21e\] {
+  --tw-text-opacity: 1;
+  color: rgb(255 178 30 / var(--tw-text-opacity, 1));
 }
 .text-\[var\(--accent\)\] {
   color: var(--accent);

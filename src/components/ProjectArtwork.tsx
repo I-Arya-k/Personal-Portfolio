@@ -118,9 +118,9 @@ export default function ProjectArtwork({
           className="ring-poster bg-gradient-to-br from-[#1c1a17] via-[#28231e] to-[#141210] text-[#f3ede4]"
           aria-hidden="true"
         >
-          <span className="ring-kicker text-[#cfa978]">AABHA GROUP · 02</span>
+          <span className="ring-kicker text-[#ffb21e]">AABHA GROUP · 02</span>
           <div className="my-auto">
-            <span className="font-serif text-[26px] leading-none text-[#cfa978] block mb-1.5">
+            <span className="font-serif text-[26px] leading-none text-[#ffb21e] block mb-1.5">
               Aa
             </span>
             <p className="text-[11px] leading-snug text-[#dcd5cb]">

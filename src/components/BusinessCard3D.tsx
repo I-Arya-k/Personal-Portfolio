@@ -69,7 +69,7 @@ export default function BusinessCard3D() {
           </div>
         </div>
         <div className="fc b">
-          <span className="mono" style={{ color: "#cfa978" }}>
+          <span className="mono" style={{ color: "#ffb21e" }}>
             Let’s talk
           </span>
           <div className="card-back-rows">
